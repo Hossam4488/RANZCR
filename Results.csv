@@ -1,0 +1,9 @@
+Model,Accuracy,F1,AUC,Parameters
+EfficientNet,91.92%,90.21%,96.73%,4.02 M
+ResNeXT,85.59%,88.30%,95.79%,25.54 M
+InceptionNet,86.49%,89.04%,96.16%,54.33 M
+,,,,
+Model,Accuracy,Jaccard,,
+ResUNet 18,98.29%,75.23%,,
+PAN,98.34%,75.26%,,
+FPN,98.40%,76.30%,,
